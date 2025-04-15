@@ -1,5 +1,5 @@
 # 🌱 Welcome to the GaGa wiki
-## Descripcion
+##  🌱Descripcion
 Gestión Avanzada
 Hace referencia al enfoque inteligente y sistemático del proyecto para recopilar, organizar y analizar datos ambientales de forma continua y automatizada.
 
