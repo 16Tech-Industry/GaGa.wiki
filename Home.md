@@ -23,5 +23,7 @@ Representa el núcleo del sistema: el análisis de datos ambientales y energéti
 | Valentin Juarez    | Valentin-Juarez   |Desarrollador FrontEnd   |
 | Luciano Cañas     | CryptoEmpireR4    |Desarrollador FrontEnd   |
 
+![image](https://github.com/user-attachments/assets/be1193c0-7930-46c7-a22c-6d0810158aba)
+
 ## iconos (ignorar)
 # 🌿🌱🌳🍃🌻🌾🪴
