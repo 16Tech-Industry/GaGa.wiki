@@ -18,10 +18,10 @@ Representa el núcleo del sistema: el análisis de datos ambientales y energéti
 |----------|----------|----------|
 | Bautista Bustos   | bautibustos   | ScrumMaster   |
 | Guillermo Giraudo   | Guillermogiraudo7      | Director de Desarrollo   |
+| Heyme Coraspe Bueno     | HeymeCoraspe    |Directora de Diseño   |
 | Franco Avila  | Franco   | Desarrollador FrontEnd  |
 | Valentin Juarez    | Valentin-Juarez   |Desarrollador FrontEnd   |
-| COMPLETAR     | COMPLETAR    |COMPLETAR   |
-| COMPLETAR     | COMPLETAR    |COMPLETAR   |
+| Luciano Cañas     | CryptoEmpireR4    |Desarrollador FrontEnd   |
 
 ## iconos (ignorar)
 # 🌿🌱🌳🍃🌻🌾🪴
