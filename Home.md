@@ -7,5 +7,15 @@ Hace referencia al enfoque inteligente y sistemático del proyecto para recopila
 Green Analytics
 Representa el núcleo del sistema: el análisis de datos ambientales y energéticos con una finalidad ecológica. Involucra el monitoreo del consumo energético, el cálculo del ahorro, la evaluación de variaciones de temperatura y la generación de insights para tomar decisiones sostenibles.
 
+# 🌻Personal
+| Nombre y apellido| Usuario Git | Rol en el proyecto |
+|----------|----------|----------|
+| Bautista Bustos   | bautibustos   | ScrumMaster   |
+| COMPLETAR   | COMPLETAR      | COMPLETAR   |
+| COMPLETAR     | COMPLETAR    |COMPLETAR   |
+| COMPLETAR     | COMPLETAR    |COMPLETAR   |
+| COMPLETAR     | COMPLETAR    |COMPLETAR   |
+| COMPLETAR     | COMPLETAR    |COMPLETAR   |
+
 ## iconos (ignorar)
 # 🌿🌱🌳🍃🌻🌾🪴
