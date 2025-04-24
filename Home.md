@@ -18,7 +18,7 @@ Representa el núcleo del sistema: el análisis de datos ambientales y energéti
 |----------|----------|----------|
 | Bautista Bustos   | bautibustos   | ScrumMaster   |
 | Guillermo Giraudo   | Guillermogiraudo7      | Director de Desarrollo   |
-| COMPLETAR     | COMPLETAR    |COMPLETAR   |
+| Franco Avila  | Franco   | Desarrollador FrontEnd  |
 | COMPLETAR     | COMPLETAR    |COMPLETAR   |
 | COMPLETAR     | COMPLETAR    |COMPLETAR   |
 | COMPLETAR     | COMPLETAR    |COMPLETAR   |
