@@ -25,5 +25,5 @@ Representa el núcleo del sistema: el análisis de datos ambientales y energéti
 
 ![image](https://github.com/user-attachments/assets/be1193c0-7930-46c7-a22c-6d0810158aba)
 
-## iconos (ignorar)
+## Iconos (ignorar)
 # 🌿🌱🌳🍃🌻🌾🪴
