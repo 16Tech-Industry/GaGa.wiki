@@ -17,7 +17,7 @@ Representa el núcleo del sistema: el análisis de datos ambientales y energéti
 | Nombre y apellido| Usuario Git | Rol en el proyecto |
 |----------|----------|----------|
 | Bautista Bustos   | bautibustos   | ScrumMaster   |
-| COMPLETAR   | COMPLETAR      | COMPLETAR   |
+| Guillermo Giraudo   | Guillermogiraudo7      | Director de Desarrollo   |
 | COMPLETAR     | COMPLETAR    |COMPLETAR   |
 | COMPLETAR     | COMPLETAR    |COMPLETAR   |
 | COMPLETAR     | COMPLETAR    |COMPLETAR   |
