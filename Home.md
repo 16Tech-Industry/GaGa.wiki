@@ -10,7 +10,7 @@ Representa el núcleo del sistema: el análisis de datos ambientales y energéti
 ![image](https://github.com/user-attachments/assets/acda6722-af7d-41b0-9fae-50f7a0806df1)
 
 # 🪴 [Documento IEEE830](https://docs.google.com/document/d/1rRqNkNpXYsbmNrNWr_PnewrQiKqvNXx0/edit?usp=sharing&ouid=117368072453478349062&rtpof=true&sd=true)
-# 🌳 [Plantilla de Historias de Usuario](https://docs.google.com/spreadsheets/d/1XfpmyuNK6GNeJSUk7jZ9SxSdhIc_L5TP/edit?usp=sharing&ouid=117368072453478349062&rtpof=true&sd=true)
+# 🌳 [Historias de Usuario](https://docs.google.com/spreadsheets/d/1XfpmyuNK6GNeJSUk7jZ9SxSdhIc_L5TP/edit?usp=sharing&ouid=117368072453478349062&rtpof=true&sd=true)
 
 
 # 🌻Participantes
