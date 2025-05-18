@@ -18,7 +18,7 @@ El documento FullStack estuvo a cargo de Bautista Bustos, Luciano Cañas y Heyme
 # 🌳 [Historias de Usuario](https://docs.google.com/spreadsheets/d/1XfpmyuNK6GNeJSUk7jZ9SxSdhIc_L5TP/edit?usp=sharing&ouid=117368072453478349062&rtpof=true&sd=true)
 # 🍃 Casos de Uso
 ![image](https://github.com/user-attachments/assets/94c24f16-1cd7-4c71-bd31-58cfcf3e1d19)
-
+![image](https://github.com/user-attachments/assets/5f016b51-ee5f-4231-95fb-cfee3b16cd7a)
 
 # 🌻Participantes
 | Nombre y apellido| Usuario Git | Rol en el proyecto |
