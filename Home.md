@@ -17,7 +17,8 @@ El documento FullStack estuvo a cargo de Bautista Bustos, Luciano Cañas y Heyme
 # 🪴 [Documento IEEE830](https://docs.google.com/document/d/1rRqNkNpXYsbmNrNWr_PnewrQiKqvNXx0/edit?usp=sharing&ouid=117368072453478349062&rtpof=true&sd=true)
 # 🌳 [Historias de Usuario](https://docs.google.com/spreadsheets/d/1XfpmyuNK6GNeJSUk7jZ9SxSdhIc_L5TP/edit?usp=sharing&ouid=117368072453478349062&rtpof=true&sd=true)
 # 🍃 Casos de Uso
-![image](https://github.com/user-attachments/assets/94c24f16-1cd7-4c71-bd31-58cfcf3e1d19)
+![image](https://github.com/user-attachments/assets/0622e6ac-c684-413b-a5c3-5b8e1be24b55)
+
 ![image](https://github.com/user-attachments/assets/ddc0bfb1-2fa0-4091-a31d-3bf3877761fa)
 
 
