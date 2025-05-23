@@ -12,8 +12,4 @@ El Product Backlog fue confeccionado por Guillermo Giraudo, Franco Avila y Valen
 
 El documento FullStack estuvo a cargo de Bautista Bustos, Luciano Cañas y Heyme Coraspe, quienes se enfocaron en describir la estructura general del proyecto, respetando los lineamientos establecidos para la elaboración del proyecto ABP.
 
-![image](https://github.com/user-attachments/assets/acda6722-af7d-41b0-9fae-50f7a0806df1)
-
-
-## Iconos (ignorar)
-# 🌿🌱🌳🍃🌻🌾🪴
+23/5 Reestructuración de la Wiki-Page división en secciones 
