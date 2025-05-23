@@ -14,17 +14,6 @@ El documento FullStack estuvo a cargo de Bautista Bustos, Luciano Cañas y Heyme
 
 ![image](https://github.com/user-attachments/assets/acda6722-af7d-41b0-9fae-50f7a0806df1)
 
-# 🌻Participantes
-| Nombre y apellido| Usuario Git | Rol en el proyecto |
-|----------|----------|----------|
-| Bautista Bustos   | bautibustos   | ScrumMaster   |
-| Guillermo Giraudo   | Guillermogiraudo7      | Director de Desarrollo   |
-| Heyme Coraspe Bueno     | HeymeCoraspe    |Directora de Diseño   |
-| Valentin Juarez    | Valentin-Juarez   |Desarrollador BackEnd   |
-| Franco Avila  | Fran7890   | Desarrollador FrontEnd  |
-| Luciano Cañas     | CryptoEmpireR4    |Desarrollador FrontEnd   |
-
-![image](https://github.com/user-attachments/assets/be1193c0-7930-46c7-a22c-6d0810158aba)
 
 ## Iconos (ignorar)
 # 🌿🌱🌳🍃🌻🌾🪴
