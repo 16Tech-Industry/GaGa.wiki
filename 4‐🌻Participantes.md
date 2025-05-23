@@ -1,9 +1,9 @@
 
 | Nombre y apellido| Usuario Git | Rol en el proyecto |
 |----------|----------|----------|
-| Bautista Bustos   | bautibustos   | ScrumMaster   |
+| Bautista Bustos   | bautibustos   | ScrumMaster  y BackEnd|
 | Guillermo Giraudo   | Guillermogiraudo7      | Desarrollo   |
-| Heyme Coraspe Bueno     | HeymeCoraspe    |Diseño   |
+| Heyme Coraspe Bueno     | HeymeCoraspe    |FrontEnd   |
 | Valentin Juarez    | Valentin-Juarez   |BackEnd   |
 | Franco Avila  | Fran7890   |FrontEnd  |
 | Luciano Cañas     | CryptoEmpireR4    |FrontEnd   |
