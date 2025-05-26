@@ -2,13 +2,13 @@
 # 🌳 [Historias de Usuario](https://docs.google.com/spreadsheets/d/1XfpmyuNK6GNeJSUk7jZ9SxSdhIc_L5TP/edit?usp=sharing&ouid=117368072453478349062&rtpof=true&sd=true)
 
 #⚕️Sistema de branching
-main
-│
-dev
-   ├───/Franco
-   ├───/Franco-Ivan
-   ├───/Guillermo_Dev
-   ├───/LCanasDev
-   ├───/Valentin_Dev
-   ├───/bauti_dev
-   └───/heyme-corapse
+`main`
+`│`
+`dev`
+   `├───/Franco`
+   `├───/Franco-Ivan`
+   `├───/Guillermo_Dev`
+   `├───/LCanasDev`
+   `├───/Valentin_Dev`
+   `├───/bauti_dev`
+   `└───/heyme-corapse`
