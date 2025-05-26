@@ -1,2 +1,0 @@
-
-el equipo se reunió nuevamente para un scrum diario. El objetivo principal de esta sesión fue corroborar el progreso de las tareas asignadas a cada integrante desde la última reunión. Se realizó una revisión individual para asegurar que todos los miembros estuvieran encaminados y para identificar cualquier obstáculo o necesidad de apoyo.
