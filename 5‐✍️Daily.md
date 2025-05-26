@@ -6,7 +6,7 @@ Franco : Redacción de contenido ("Sobre nosotros", descripción de empresa) y c
 
 Guille : Creación de la página "Sobre nosotros" (con apoyo de Franco).
 
-# Valentín : Construcción del tablero (con colaboración de Bauti para gráficos).
+Valentín : Construcción del tablero (con colaboración de Bauti para gráficos).
 
 Heyme : Funcionalidad de registro.
 
