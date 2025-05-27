@@ -12,8 +12,12 @@ dev
    ├───/LCanasDev
    ├───/Valentin_Dev
    ├───/bauti_dev
+   ├───/bauti_dev_v2
    └───/heyme-corapse
 ```
 * Main: línea de desarrollo principal y más estable de un proyecto.
 * Dev: línea de desarrollo activa del proyecto.
 * Nombres: línea de desarrollo de cada integrante del proyecto.
+
+27/5/25 
+Creación de bauti_dev_v2. Creada en base a la ultima versión hasta la fecha de la rama Main, con la finalidad de realizar fix y modificaciones de index.html. Evitando usar bauti_dev para la conservación del index.html pre boostrap.
