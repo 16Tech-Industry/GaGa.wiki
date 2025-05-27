@@ -23,3 +23,6 @@ el equipo se reunió nuevamente para un scrum diario. El objetivo principal de e
 Se dividieron las tareas que nos asignaron durante la entrega.
 El objetivo fue organizar y distribuir las tareas pendientes identificadas en la devolución, para avanzar con las correcciones durante la semana y asegurar que estén finalizadas en tiempo y forma para el próximo control
 Lucho no se encuentra presente en la daily del día pero se le avisaron sus tareas correspondientes.
+---------------------------------------------------------------------------------------------------------------------------------------------------
+# Daily del día 26/05/2025:
+ El equipo se reúnio para revisar el estado de las tareas individuales . Durante la diaria, se cerraron varias tareas completadas y se asignaron nuevas tareas a algunos miembros del equipo para el día de hoy. El objetivo fue asegurar la continuidad del trabajo y la asignación eficiente de responsabilidades.
