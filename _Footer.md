@@ -4,23 +4,24 @@
 **Duración:** 26/05/2025 - 06/06/2025
 
 ## Objetivos del Sprint
--Documentar proceso
+-Documentar proceso<br>
 -Desarrollar maqueta
 
 ## Tareas específicas
 
--Primer scrum: Tareas iniciales distribuidas para sentar las bases de la aplicación.
--Franco : Redacción de contenido ("Sobre nosotros", descripción de empresa) y colaboración en CSS para iniciar sesión/registro.
--Guille : Creación de la página "Sobre nosotros" (con apoyo de Franco).
--Valentín : Construcción del tablero (con colaboración de Bautista para gráficos).
--Heyme : Funcionalidad de registro.
--Lucho : Desarrollo del inicio de sesión.
--Bautista : Creación de la página index y apoyo en gráficos para el tablero.
+-Primer scrum: Tareas iniciales distribuidas para sentar las bases de la aplicación. Sistema de branch.<br>
+-Heyme : Funcionalidad de registro. Organización de carpetas.<br>
+-Franco : Redacción de contenido ("Sobre nosotros", descripción de empresa) y colaboración en CSS para iniciar sesión/registro.<br>
+-Guille : Creación de la página "Sobre nosotros" (con apoyo de Franco).<br>
+-Valentín : Construcción del tablero (con colaboración de Bautista para gráficos).<br>
+-Lucho : Desarrollo del inicio de sesión.<br>
+-Bautista : Creación de la página index y apoyo en gráficos para el tablero.<br>
 
 ## Dependencias / Bloqueos
 -Unificación de estilos para formularios
 
 ## Criterios de Éxito
 -Navegación por las distintas páginas <br>
--Estilos unificados
+-Estilos unificados<br>
 -Sprint backlog implementado.
+-Sistema de branch
