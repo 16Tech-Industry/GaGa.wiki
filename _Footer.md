@@ -21,6 +21,6 @@
 -Unificación de estilos para formularios
 
 ## Criterios de Éxito
--Navegación por las distintas páginas
+-Navegación por las distintas páginas <br>
 -Estilos unificados
 -Sprint backlog implementado.
