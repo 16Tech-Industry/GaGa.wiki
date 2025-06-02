@@ -16,7 +16,7 @@ Bauti : Creación de la página index y apoyo en gráficos para el tablero.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 # Daily del dia 12/05/2025:
-el equipo se reunió nuevamente para un scrum diario. El objetivo principal de esta sesión fue corroborar el progreso de las tareas asignadas a cada integrante desde la última reunión. Se realizó una revisión individual para asegurar que todos los miembros estuvieran encaminados y para identificar cualquier obstáculo o necesidad de apoyo.
+El equipo se reunió nuevamente para un scrum diario. El objetivo principal de esta sesión fue corroborar el progreso de las tareas asignadas a cada integrante desde la última reunión. Se realizó una revisión individual para asegurar que todos los miembros estuvieran encaminados y para identificar cualquier obstáculo o necesidad de apoyo.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 # Daily del día 23/05/2025:
@@ -25,4 +25,4 @@ El objetivo fue organizar y distribuir las tareas pendientes identificadas en la
 Lucho no se encuentra presente en la daily del día pero se le avisaron sus tareas correspondientes.
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 # Daily del día 26/05/2025:
- El equipo se reúnio para revisar el estado de las tareas individuales . Durante la diaria, se cerraron varias tareas completadas y se asignaron nuevas tareas a algunos miembros del equipo para el día de hoy. El objetivo fue asegurar la continuidad del trabajo y la asignación eficiente de responsabilidades.
+El equipo se reúnio para revisar el estado de las tareas individuales . Durante la diaria, se cerraron varias tareas completadas y se asignaron nuevas tareas a algunos miembros del equipo para el día de hoy. El objetivo fue asegurar la continuidad del trabajo y la asignación eficiente de responsabilidades.
