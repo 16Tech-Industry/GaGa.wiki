@@ -28,3 +28,7 @@ Lucho no se encuentra presente en la daily del día pero se le avisaron sus tare
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 # Daily del día 26/05/2025:
 El equipo se reúnio para revisar el estado de las tareas individuales . Durante la diaria, se cerraron varias tareas completadas y se asignaron nuevas tareas a algunos miembros del equipo para el día de hoy. El objetivo fue asegurar la continuidad del trabajo y la asignación eficiente de responsabilidades.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+# Daily del día 03/06/2025:
+En la daily de hoy, Valentín pidió ayuda a Heyme con el dashboard. Se realizó una revisión del estado actual de cada integrante y de las tareas en curso. Lucho no estuvo presente. Se finalizó la documentación correspondiente al IEEE y se revisó el Product Backlog. Además, se coordinó la organización de la próxima reunión del equipo.
