@@ -31,4 +31,4 @@ El equipo se reúnio para revisar el estado de las tareas individuales . Durante
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 # Daily del día 03/06/2025:
-En la daily de hoy, Valentín pidió ayuda a Heyme con el dashboard. Se realizó una revisión del estado actual de cada integrante y de las tareas en curso. Lucho no estuvo presente. Se finalizó la documentación correspondiente al IEEE y se revisó el Product Backlog. Además, se coordinó la organización de la próxima reunión del equipo.
+Durante la daily se abordaron varios temas importantes. Valentín solicitó apoyo a Heyme con el desarrollo del dashboard. Se revisó el estado actual de cada miembro del equipo y el avance de las tareas asignadas. Lucho no participó de la reunión. También se dio por finalizada la documentación del IEEE, se revisó el Product Backlog y se coordinó la organización de la próxima reunión.
