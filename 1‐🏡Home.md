@@ -22,3 +22,6 @@ Se añadio el sistema de Branching en el apartado Documentacion.
 
 26/5/25 
 Se añadio la carpeta portfolio dentro de la carpeta Maqueta
+
+4/6/25
+Se modifico la plantilla de product backlog en la Historia #3
