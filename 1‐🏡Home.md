@@ -25,3 +25,6 @@ Se añadio la carpeta portfolio dentro de la carpeta Maqueta
 
 4/6/25
 Se modifico la plantilla de product backlog en la Historia #3
+
+7/6/25 
+Se cargon los portfolios, se añadio el diagrama de clases a la wiki.
