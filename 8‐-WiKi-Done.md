@@ -4,25 +4,24 @@ Definition of Done
 
   Explicar cuando una Issue o historia de usuario se considere realmente terminada o haya finalizado la revision
 
-    ✅ Criterios de Aceptación Cumplidos
+ Criterios de Aceptación Cumplidos
 
         La funcionalidad cumple con los criterios de aceptación definidos en la historia de usuario o requerimiento.
 
         No hay errores criticos.
 
-    ✅ Pruebas Completadas
+ Pruebas Completadas
 
          El codigo esta escrito y testeado de acuerdo con The World Wide Web Consortium (W3C).
 
          Se realizaron pruebas unitarias y en conjunto para asegurar el correcto funcionamiento
 
-    ✅ Despliegue en Entorno de Producción
+ Despliegue en Entorno de Producción
+       El código se ha integrado en la rama principal y está disponible en el entorno de producción o preproducción.
 
-        El código se ha integrado en la rama principal y está disponible en el entorno de producción o preproducción.
+       Se ha desplegado correctamente en el entorno de destino.
 
-        Se ha desplegado correctamente en el entorno de destino.
-
-    ✅ Documentación Actualizada
+Documentación Actualizada
 
         La funcionalidad está completamente documentada tanto en términos técnicos como funcionales.
 
