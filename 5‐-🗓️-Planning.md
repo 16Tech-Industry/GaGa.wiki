@@ -1,3 +1,4 @@
+#  Sprint #2‐ Proyecto GaGa
 
 **Duración:** 26/05/2025 - 06/06/2025
 
@@ -22,3 +23,5 @@
 -Sprint backlog implementado.<br>
 -Sistema de branch.<br>
 -Estilos unificados
+
+# Sprint 3
