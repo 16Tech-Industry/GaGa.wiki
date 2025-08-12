@@ -28,3 +28,6 @@ Se modifico la plantilla de product backlog en la Historia #3
 
 7/6/25 
 Se cargon los portfolios, se añadio el diagrama de clases a la wiki.
+
+12/8/25
+Se retomaron las actividades. Se modifica backlog, se inicia nuevo sprint, nueva milestone.
