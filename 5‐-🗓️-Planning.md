@@ -37,19 +37,19 @@
 ## ✅ Tareas específicas
 -Primer scrum: Definición de estructura base en Angular, configuración de routing y módulos.<br>
 
--Fran y Valen:<br>
+Fran y Valen:<br>
   -Migrar diseño de Landing Page y Quiénes Somos a Angular.<br>
   -Asegurar estilos y adaptabilidad.<br>
 
--Lucho y Heyme:<br>
+Lucho y Heyme:<br>
   -Desarrollo de páginas de Registro e Inicio de Sesión.<br>
   -Implementar formularios reactivos con validaciones.<br>
 
--Guille y Bauti:<br>
+Guille y Bauti:<br>
   -Construcción de Dashboard Admin (incluye CRUD – Alta de registros).<br>
   -Construcción de Dashboard Cliente (vista simplificada).<br>
 
--Todos:<br>
+Todos:<br>
   -Revisión de estilos globales.<br>
   -Pruebas de navegación y rutas.<br>
 
