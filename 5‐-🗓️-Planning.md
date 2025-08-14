@@ -29,38 +29,39 @@
 **Duración:** 14/08/2025 – 18/08/2025
 
 ## 🎯 Objetivo del Sprint
--Implementar la SPA (Single Page Application) en Angular con routing y páginas definidas.
--Desarrollar y conectar las páginas: HOME (Landing Page), Registro e Inicio de Sesión, Dashboard por rol y Gestión de Contenido (CRUD - Alta).
+-Implementar la SPA (Single Page Application) en Angular con routing y páginas definidas.<br>
+-Desarrollar y conectar las páginas: HOME (Landing Page), Registro e Inicio de Sesión, Dashboard por rol y Gestión de Contenido (CRUD - Alta).<br>
 -Formularios reactivos con validaciones.
 
 
 ## ✅ Tareas específicas
--Primer scrum: Definición de estructura base en Angular, configuración de routing y módulos.
--Fran y Valen:
-   Migrar diseño de Landing Page y Quiénes Somos a Angular.
-   Asegurar estilos y adaptabilidad.
+-Primer scrum: Definición de estructura base en Angular, configuración de routing y módulos.<br>
 
--Lucho y Heyme:
-   Desarrollo de páginas de Registro e Inicio de Sesión.
-   Implementar formularios reactivos con validaciones.
+-Fran y Valen:<br>
+  -Migrar diseño de Landing Page y Quiénes Somos a Angular.<br>
+  -Asegurar estilos y adaptabilidad.<br>
 
--Guille y Bauti:
-   Construcción de Dashboard Admin (incluye CRUD – Alta de registros).
-   Construcción de Dashboard Cliente (vista simplificada).
+-Lucho y Heyme:<br>
+  -Desarrollo de páginas de Registro e Inicio de Sesión.<br>
+  -Implementar formularios reactivos con validaciones.<br>
 
--Todos:
-   Revisión de estilos globales.
-   Pruebas de navegación y rutas.
+-Guille y Bauti:<br>
+  -Construcción de Dashboard Admin (incluye CRUD – Alta de registros).<br>
+  -Construcción de Dashboard Cliente (vista simplificada).<br>
 
-
-## 🔗 Dependencias / Bloqueos
- -Estructura base en Angular y routing listos antes de integrar las páginas.
- -Unificación de estilos para asegurar consistencia visual.
- -Validaciones de formularios definidas antes de codificar.
+-Todos:<br>
+  -Revisión de estilos globales.<br>
+  -Pruebas de navegación y rutas.<br>
 
 
-## 📌 Criterios de Éxito
- -SPA navegable con rutas funcionales para todas las páginas.
- -Formularios de registro e inicio de sesión con validaciones funcionando.
- -CRUD (Alta) operativo en dashboard de admin.
- -Estilos unificados en todas las páginas.
+## 🔗 Dependencias / Bloqueos<br>
+ -Estructura base en Angular y routing listos antes de integrar las páginas.<br>
+ -Unificación de estilos para asegurar consistencia visual.<br>
+ -Validaciones de formularios definidas antes de codificar.<br>
+
+
+## 📌 Criterios de Éxito<br>
+ -SPA navegable con rutas funcionales para todas las páginas.<br>
+ -Formularios de registro e inicio de sesión con validaciones funcionando.<br>
+ -CRUD (Alta) operativo en dashboard de admin.<br>
+ -Estilos unificados en todas las páginas.<br>
