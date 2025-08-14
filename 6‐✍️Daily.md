@@ -78,3 +78,15 @@ Avances y estado actual:
 • Lucho: Ausente.
 
 Impedimentos: Ninguno reportado.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+# Daily del día 12/08/2025:
+Objetivo: Realizar la planificación del Sprint 3, evaluando las tareas pendientes y asignando correcciones a cada integrante.
+
+Avances y estado actual:
+
+• Se evaluaron las tareas que requieren corrección.
+
+• Se dividieron y asignaron las tareas a cada integrante del equipo.
+
+Impedimentos: Ninguno reportado.
