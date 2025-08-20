@@ -18,16 +18,19 @@ El documento FullStack estuvo a cargo de Bautista Bustos, Luciano Cañas y Heyme
 Reestructuración de la Wiki-Page división en secciones 
 
 26/5/25 
-Se añadio el sistema de Branching en el apartado Documentacion.
+Se añadió el sistema de Branching en el apartado Documentación.
 
 26/5/25 
-Se añadio la carpeta portfolio dentro de la carpeta Maqueta
+Se añadió la carpeta portfolio dentro de la carpeta Maqueta
 
 4/6/25
 Se modifico la plantilla de product backlog en la Historia #3
 
 7/6/25 
-Se cargon los portfolios, se añadio el diagrama de clases a la wiki.
+Se cargaron los portfolios, se añadio el diagrama de clases a la wiki.
 
 12/8/25
 Se retomaron las actividades. Se modifica backlog, se inicia nuevo sprint, nueva milestone.
+
+18/8/25
+Se inicio la "traducción" de la maqueta en HTML y CSS a Angular
