@@ -90,3 +90,35 @@ Avances y estado actual:
 • Se dividieron y asignaron las tareas a cada integrante del equipo.
 
 Impedimentos: Ninguno reportado.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+# Daily del día 19/08/2025:
+Objetivo: Control de las tareas Asignadas .
+
+Avances y estado actual:
+
+• Franco tuvo inconveniente con la clonacion de angular  para poder trabajar y en la llamada se resolvio el problema .
+
+• Bauti y Guille empezaron a  gestionar el dashboard.
+
+• Heyme y Lucho comenzaron a ver los nuevos cambios de Login y Registrarse.
+
+Impedimentos: Ninguno reportado.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+# Daily del día 21/08/2025:
+Objetivo: Avanzar en el desarrollo de las páginas individuales del equipo.
+
+Avances y estado actual:
+
+• Bauti: Ayudó a Lucho con los estilos de su página y la instalaccion de unas dependencias.
+
+• Valentín: Colaboró con Bauti en sus tareas.
+
+• Guille: Avanzó en sus tareas asignadas y solicitó ayuda para continuar.
+
+• Heyme: Presentó sus resultados, identificó dos bugs y pidió ayuda al equipo para resolverlos.
+
+Impedimentos:Ninguno reportado.
+
+
