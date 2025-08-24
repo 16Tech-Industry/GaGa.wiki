@@ -22,6 +22,6 @@ dev
 27/5/25 
 Creación de bauti_dev_v2. Creada en base a la ultima versión hasta la fecha de la rama Main, con la finalidad de realizar fix y modificaciones de index.html. Evitando usar bauti_dev para la conservación del index.html pre boostrap.
 
-#🧩 Diagrama de Modularización.
+#🧩 Diagrama de Modularización.<br>
 [gaga_diagrama_modularizacion.pdf](https://github.com/user-attachments/files/21959392/gaga_diagrama_modularizacion.pdf)
 
