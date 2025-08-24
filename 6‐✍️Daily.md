@@ -119,6 +119,35 @@ Avances y estado actual:
 
 • Heyme: Presentó sus resultados, identificó dos bugs y pidió ayuda al equipo para resolverlos.
 
-Impedimentos:Ninguno reportado.
+Impedimentos: Ninguno reportado.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+# Daily del día 22/08/2025:
+Objetivo: Mostrar avances de cara a la finalización de proyecto para su entrega.
+
+• Bauti: revisión del Product Backlog y avance del desarrollo de las historias de usuario.
+
+• Valentín: Reporta ajustes y modificación en la wikidone. Avances con dashboard administración de usuarios.
+
+• Guille y Franco trabajan en conjunto en la página sobre nosotros y muestran avances.
+
+• Heyme y Lucho: trabajan en conjunto para modificar y unificar los estilos del registro e inicio de sesión.
+
+Impedimentos: trabajo con las rutas de angular, proponemos alternativas de resolución y trabajamos en ellas en conjunto.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+# Daily del día 24/08/2025:
+
+• Bauti: Finaliza el trabajo sobre las rutas de acceso angular.
+
+• Valentín: Trabaja sobre la plantilla-ieee830 para su entrega.
+
+• Guille y Franco continúan el trabajo de ruteo de angular. Relización de release
+
+• Heyme: Documentación de daily y trabajo en el diagrama de modularización.
+
+• Lucho: Finalización de trabajos en el estilo de registro y login;
+
+Impedimentos: Unificación de ramas, Trabajamos en conjunto para ir actualizando las ramas individuales y la unificación en la rama dev para finalizar el release.
 
 
