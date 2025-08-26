@@ -34,3 +34,6 @@ Se retomaron las actividades. Se modifica backlog, se inicia nuevo sprint, nueva
 
 18/8/25
 Se inicio la "traducción" de la maqueta en HTML y CSS a Angular
+
+25/05/25 
+Creacion de la primera Release y continuidad de ka seremonia SCRUM. Creación del apartado Review.
