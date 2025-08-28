@@ -68,9 +68,9 @@ Todos:<br>
 
 #  Sprint #4 ‐ Proyecto GaGa
 
-### Duración: 25/08/2025 – 14/09/2025
+**Duración:** 25/08/2025 – 14/09/2025
 
-##🎯 Objetivo del Sprint
+## 🎯 Objetivo del Sprint
 
 -Implementar la SPA (Single Page Application) en Angular, con páginas: HOME, Registro e Inicio de Sesión, Dashboard, Gestión de Contenido (CRUD), Quiénes Somos.<br>
 -Incorporar servicios que consuman APIs de prueba (GET) en lugar de hardcode.<br>
