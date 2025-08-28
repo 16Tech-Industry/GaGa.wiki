@@ -23,7 +23,7 @@
 -Sprint backlog implementado.<br>
 -Sistema de branch.<br>
 -Estilos unificados
-
+<br>
 
 #  Sprint #3‐ Proyecto GaGa
 **Duración:** 14/08/2025 – 18/08/2025
@@ -65,7 +65,7 @@ Todos:<br>
  -Formularios de registro e inicio de sesión con validaciones funcionando.<br>
  -CRUD (Alta) operativo en dashboard de admin.<br>
  -Estilos unificados en todas las páginas.<br>
-
+<br>
 #  Sprint #4 ‐ Proyecto GaGa
 
 **Duración:** 25/08/2025 – 14/09/2025
