@@ -150,4 +150,16 @@ Impedimentos: trabajo con las rutas de angular, proponemos alternativas de resol
 
 Impedimentos: Unificación de ramas, Trabajamos en conjunto para ir actualizando las ramas individuales y la unificación en la rama dev para finalizar el release.
 
+---------------------------------------------------------------------------------------------------------------------------------------------------
+# Daily del día 28/08/2025:
+
+• Fran: informa que está trabajando en el diagrama de clases.
+
+• Valen: informa ajustes en la landing con respecto al responsive.
+
+• Bauti: informa estar trabajando en en las issues y deja para revisión diagrama de base de datos.
+
+• Heyme: informa haber realizado la planning.
+
+Impedimentos: Heyme informa no poder ajustar la navbar del registro, acuerda no agregarle navbar y agregar un acceso al inicio
 
