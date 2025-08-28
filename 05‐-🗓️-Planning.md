@@ -88,7 +88,7 @@ Lucho:<br>
 -Asegurar que criterios de aceptación e historias de usuario estén completos.<br>
 
 Heyme:<br>
--Planning del sprint.
+-Planning del sprint.<br>
 -Control de hitos y entregables semanales.<br>
 
 Guille:<br>
