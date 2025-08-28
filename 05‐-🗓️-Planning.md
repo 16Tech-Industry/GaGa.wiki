@@ -66,9 +66,9 @@ Todos:<br>
  -CRUD (Alta) operativo en dashboard de admin.<br>
  -Estilos unificados en todas las páginas.<br>
 
-# Sprint #4 ‐ Proyecto GaGa
+#  Sprint #4 ‐ Proyecto GaGa
 
-**Duración:** 25/08/2025 – 14/09/2025
+### Duración: 25/08/2025 – 14/09/2025
 
 ##🎯 Objetivo del Sprint
 
@@ -77,7 +77,7 @@ Todos:<br>
 -Diseñar la Base de Datos en sus tres niveles (Conceptual, Lógico y Físico) y entregar el script de creación.<br>
 -Mantener actualizado: Wiki, GitHub Issues, Milestone (Sprint 4), Project (Kanban), Release v0.2.0-alpha.<br>
 
-##✅ Tareas Específicas
+## ✅ Tareas Específicas
 
 Fran y Bauti:<br>
 -Diseño de diagramas (DB: Conceptual, Lógico, Físico).<br>
@@ -104,7 +104,7 @@ Todos:<br>
 -Actualización de Wiki (novedades de equipo, ceremonias).<br>
 -Integración y pruebas de navegación.<br>
 
-##🔗 Dependencias / Bloqueos
+## 🔗 Dependencias / Bloqueos
 
 Front Angular:<br>
 -Routing y servicios configurados antes de integrar las páginas.<br>
@@ -118,7 +118,7 @@ Documentación:<br>
 -IEEE 830 y criterios de aceptación definidos antes de codificar.<br>
 -Wiki actualizada antes de la entrega final.<br>
 
-##📌 Criterios de Éxito<br>
+## 📌 Criterios de Éxito<br>
 
 -La SPA es navegable, con rutas funcionales y servicios GET consumiendo APIs de prueba.<br>
 -Las páginas (Home, Registro, Inicio de Sesión, Dashboard, CRUD, Quiénes Somos) están implementadas y sin datos hardcodeados.<br>
