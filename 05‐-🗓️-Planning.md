@@ -65,3 +65,63 @@ Todos:<br>
  -Formularios de registro e inicio de sesión con validaciones funcionando.<br>
  -CRUD (Alta) operativo en dashboard de admin.<br>
  -Estilos unificados en todas las páginas.<br>
+
+# Sprint #4 ‐ Proyecto GaGa
+
+**Duración:** 25/08/2025 – 14/09/2025
+
+##🎯 Objetivo del Sprint
+
+-Implementar la SPA (Single Page Application) en Angular, con páginas: HOME, Registro e Inicio de Sesión, Dashboard, Gestión de Contenido (CRUD), Quiénes Somos.<br>
+-Incorporar servicios que consuman APIs de prueba (GET) en lugar de hardcode.<br>
+-Diseñar la Base de Datos en sus tres niveles (Conceptual, Lógico y Físico) y entregar el script de creación.<br>
+-Mantener actualizado: Wiki, GitHub Issues, Milestone (Sprint 4), Project (Kanban), Release v0.2.0-alpha.<br>
+
+##✅ Tareas Específicas
+
+Fran y Bauti:<br>
+-Diseño de diagramas (DB: Conceptual, Lógico, Físico).<br>
+-Generación del script de creación de la base de datos.<br>
+
+Lucho:<br>
+-Elaboración y actualización del documento IEEE 830.<br>
+-Asegurar que criterios de aceptación e historias de usuario estén completos.<br>
+
+Heyme:<br>
+-Planning del sprint.
+-Control de hitos y entregables semanales.<br>
+
+Guille:<br>
+-Facilitación de la Retrospectiva (retro ya terminada).<br>
+-Revisión de procesos y aprendizajes.<br>
+
+Valen:<br>
+-Gestión del Kanban (Project).<br>
+Actualización de issues en GitHub con milestones.<br>
+
+Todos:<br>
+-Implementación de páginas Angular con servicios API GET.<br>
+-Actualización de Wiki (novedades de equipo, ceremonias).<br>
+-Integración y pruebas de navegación.<br>
+
+##🔗 Dependencias / Bloqueos
+
+Front Angular:<br>
+-Routing y servicios configurados antes de integrar las páginas.<br>
+-Branching definido para evitar conflictos en merge.<br>
+
+Base de Datos:<br>
+-Diagramas completados antes del script de creación.<br>
+-Validación del modelo físico antes de usarlo en el frontend.<br>
+
+Documentación:<br>
+-IEEE 830 y criterios de aceptación definidos antes de codificar.<br>
+-Wiki actualizada antes de la entrega final.<br>
+
+##📌 Criterios de Éxito<br>
+
+-La SPA es navegable, con rutas funcionales y servicios GET consumiendo APIs de prueba.<br>
+-Las páginas (Home, Registro, Inicio de Sesión, Dashboard, CRUD, Quiénes Somos) están implementadas y sin datos hardcodeados.<br>
+-Base de Datos: entregados los modelos conceptual, lógico y físico + script de creación.<br>
+-Release v0.2.0-alpha creado en GitHub, con issues y milestone Sprint 4 actualizados.<br>
+-Kanban actualizado y Wiki documentada con ceremonias, historias de usuario y criterios de aceptación.<br>
