@@ -5,17 +5,21 @@
 ```
 main
 │
-dev
-   ├───/Franco
-   ├───/Franco-Ivan
-   ├───/Guillermo_Dev
-   ├───/LCanasDev
-   ├───/Valentin_Dev
-   ├───/bauti_dev
-   ├───/bauti_dev_v2
-   └───/heyme-corapse
+├───release
+│
+└───dev
+    ├───/Franco
+    ├───/Franco-Ivan
+    ├───/Guillermo_Dev
+    ├───/LCanasDev
+    ├───/Valentin_Dev
+    ├───/bauti_dev
+    ├───/bauti_dev_v2
+    └───/heyme-corapse
+
 ```
 * Main: línea de desarrollo principal y más estable de un proyecto.
+* Release: línea intermedia usada para preparar una nueva versión estable antes de pasar a main.
 * Dev: línea de desarrollo activa del proyecto.
 * Nombres: línea de desarrollo de cada integrante del proyecto.
 
