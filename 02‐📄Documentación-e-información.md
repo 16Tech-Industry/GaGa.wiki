@@ -5,7 +5,7 @@
 ```
 main
 │
-├───release
+├──release
 │
 └───dev
     ├───/Franco
