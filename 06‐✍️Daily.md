@@ -160,6 +160,16 @@ Impedimentos: Unificación de ramas, Trabajamos en conjunto para ir actualizando
 • Bauti: informa estar trabajando en en las issues y deja para revisión diagrama de base de datos.
 
 • Heyme: informa haber realizado la planning.
+---------------------------------------------------------------------------------------------------------------------------------------------------
+# Daily del día 02/09/2025:
+• Fran: muestra una correcion del footer y  presenta el diagrama de clases con las correciones pedidas.
 
-Impedimentos: Heyme informa no poder ajustar la navbar del registro, acuerda no agregarle navbar y agregar un acceso al inicio
+• Valen: muestra las correciones que  modifico en la barra de navegacion.
+
+• Guille : muestra los avances del dashboard.
+
+• Bauti: crea las nuevas tareas realiazidas para las issues  y presenta el diagrama de base de datos.
+
+• Heyme y Lucho : empiezan a debatir los avances y modificaciones del login y registro .
+
 
