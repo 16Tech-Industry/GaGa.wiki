@@ -9,12 +9,10 @@ main
 │
 └───dev
     ├───/Franco
-    ├───/Franco-Ivan
     ├───/Guillermo_Dev
     ├───/LCanasDev
-    ├───/Valentin_Dev
+    ├───/Vale_Dev
     ├───/bauti_dev
-    ├───/bauti_dev_v2
     └───/heyme-corapse
 
 ```
