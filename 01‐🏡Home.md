@@ -39,5 +39,5 @@ Se inicio la "traducción" de la maqueta en HTML y CSS a Angular
 Creación de la primera Release y continuidad de la ceremonia SCRUM. Creación del apartado Review.
 
 Semana del 8/9/25
- - Se agrego reactividad a las paginas Registro, Dashboard usuario y administrador utilizando el serivicio de json server.
+ - Se agrego reactividad a las paginas Registro, Dashboard usuario y administrador(en la vista de usuarios) utilizando el serivicio de json server.
  - Se añadió en documentación el diagrama de la base de datos.
