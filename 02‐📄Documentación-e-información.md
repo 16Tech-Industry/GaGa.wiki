@@ -27,3 +27,7 @@ Creación de bauti_dev_v2. Creada en base a la ultima versión hasta la fecha de
 # 🧩[Diagrama de modularización](https://docs.google.com/document/d/1P6UEV-HzCYmUs8Lfuhj0A1gv63mTmjE3KpAWdcIOQzY/edit?usp=sharing)<br>
 [gaga_diagrama_modularizacion.pdf](https://github.com/user-attachments/files/21959392/gaga_diagrama_modularizacion.pdf)
 
+# Diagrama de Base de Datos.
+<img width="748" height="558" alt="diagrama base de datos GaGa" src="https://github.com/user-attachments/assets/462b3c0e-e9d2-4b79-9fc1-d532bed887a8" />
+
+
