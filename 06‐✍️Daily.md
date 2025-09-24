@@ -184,7 +184,6 @@ Avances y estado actual:
 
 •Guille y Franco corrigieron  los errores del anterior sprint.
 
-Impedimentos: Ninguno reportado.
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 # Daily del día 23/09/2025:
 
@@ -193,5 +192,3 @@ Avances y estado actual:
 • Se Mostraron avances de las tareas asignadas.
 
 • Se organizo para la entrega de abp y exposicion del producto final.
-
-Impedimentos: Ninguno reportado.
