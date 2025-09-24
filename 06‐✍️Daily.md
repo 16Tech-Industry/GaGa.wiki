@@ -173,3 +173,25 @@ Impedimentos: Unificación de ramas, Trabajamos en conjunto para ir actualizando
 • Heyme y Lucho : empiezan a debatir los avances y modificaciones del login y registro .
 
 
+---------------------------------------------------------------------------------------------------------------------------------------------------
+# Daily del día 16/09/2025:
+
+Avances y estado actual:
+
+• Surgio un inconveniente en el login y un compañero lo ayudo.
+
+•Bauti y heyme empezaron a testear los dbjson.
+
+•Guille y Franco corrigieron  los errores del anterior sprint.
+
+Impedimentos: Ninguno reportado.
+---------------------------------------------------------------------------------------------------------------------------------------------------
+# Daily del día 23/09/2025:
+
+Avances y estado actual:
+
+• Se Mostraron avances de las tareas asignadas.
+
+• Se organizo para la entrega de abp y exposicion del producto final.
+
+Impedimentos: Ninguno reportado.
