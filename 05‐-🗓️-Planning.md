@@ -125,3 +125,37 @@ Documentación:<br>
 -Base de Datos: entregados los modelos conceptual, lógico y físico + script de creación.<br>
 -Release v0.2.0-alpha creado en GitHub, con issues y milestone Sprint 4 actualizados.<br>
 -Kanban actualizado y Wiki documentada con ceremonias, historias de usuario y criterios de aceptación.<br>
+
+#  Sprint #5 ‐ Proyecto GaGa
+
+**Duración:** 29/03/2025 – 12/10/2025
+
+## 🎯 Objetivo del Sprint<br>
+-Implementar la versión Fullstack de la App SPA, integrando el frontend Angular con la API REST Django bajo arquitectura limpia.<br>
+-Se desarrollarán la lógica de registro, inicio de sesión.<br>
+-CRUD funcional desde el Dashboard.<br>
+-Se utilizará PostgreSQL como motor de base de datos y se desplegará el backend en Render.<br>
+
+-Páginas involucradas:<br>
+HOME (Landing Page)<br>
+REGISTRO e INICIO DE SESIÓN<br>
+DASHBOARD, GESTIÓN DE CONTENIDO (CRUD)<br>
+QUIÉNES SOMOS<br>
+
+## ✅ Tareas Específicas<br>
+
+## 🔗 Dependencias / Bloqueos<br>
+-API Django con endpoints REST funcionales.<br>
+-Migraciones aplicadas en PostgreSQL.<br>
+-Configuración correcta de Render (entorno y conexión a DB).<br>
+-Variables de entorno definidas tanto en Angular como en Render.<br>
+-Acceso estable a internet para despliegue y pruebas.<br>
+
+## 📌 Criterios de Éxito<br>
+-El registro y el inicio de sesión básico funcionan correctamente.<br>
+-CRUD operativo (alta, baja, modificación, listado) desde el Dashboard.<br>
+-Los datos se almacenan correctamente en PostgreSQL.<br>
+-El backend está desplegado y accesible en Render.<br>
+-El frontend consume los endpoints del backend en línea.<br>
+-Las páginas se renderizan sin errores en producción.<br>
+-Interfaz coherente y navegación fluida entre secciones.<br>
