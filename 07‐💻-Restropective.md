@@ -155,3 +155,68 @@ Analizar lo ocurrido durante el Sprint 3, evaluar la implementación de la SPA e
 - Documentar de manera más precisa las validaciones y formularios antes de comenzar su implementación.  
 - Mejorar la comunicación entre pares para minimizar bloqueos durante la integración de módulos.  
 
+# 📝 Retrospective Sprint 4 - Proyecto GaGa
+**Fecha:** 14/09/2025  
+**Equipo:** 16Tech-Industry  
+**Scrum Master:** Bustos Bautista  
+**Fecha de la retrospectiva:** 14/09/2025 
+**Sprint:** Sprint 4  
+**Participantes:**  
+- Bustos Bautista  
+- Coraspe Bueno Heyme  
+- Cañas Luciano Adolfo  
+- Ávila Franco  
+- Giraudo Guillermo  
+- Juárez Valentín  
+
+---
+
+## 🎯 1. Objetivo de la Retrospective
+
+Analizar lo ocurrido durante el Sprint 4, revisar la implementación de la SPA con Angular, la incorporación de servicios, el diseño de la base de datos y la gestión de proyecto en GitHub, evaluando lo logrado frente a los objetivos planteados y a la devolución recibida.
+
+---
+
+## ✅ 2. ¿Qué salió bien?
+
+- Se logró implementar la SPA con servicios **GET** consumiendo APIs de prueba (JSON Server).  
+- Comunicación asíncrona con **observables** correctamente implementada.  
+- Uso de **Data Binding** (enlace de datos) evidenciado en la aplicación.  
+- Servicios creados siguiendo buenas prácticas con modelos definidos.  
+- Se respetó el sistema de **branching** y se creó la rama **release**.  
+- Se generó la **Release v0.2.0-alpha** en GitHub.  
+- Issues y tareas creadas como **historias de usuario**, con avance en etiquetado y priorización.  
+- Administración del tablero **Kanban** lograda, con avances visibles en el seguimiento.  
+- Documentación de las ceremonias Scrum: **planning, daily, retrospective y review** completada.  
+- Confirmaciones atómicas con mensajes claros, prefijos y descripciones coherentes.  
+
+---
+
+## ⚠️ 3. ¿Qué no salió tan bien?
+
+- Persisten **estilos repetidos** en algunos componentes.  
+- Formularios reactivos: en proceso, el login aún no redirige al registro ni incluye validaciones completas.  
+- Algunos **milestones** no se cerraron a tiempo y falta mayor claridad en la descripción de ciertas tareas.  
+- No todos los integrantes tuvieron asignación de tareas claras en los issues del Sprint 4.  
+- Se evidencian aún **datos hardcodeados** en ciertos componentes.  
+- No se implementó completamente el nuevo control de flujo `@if` y `@for`, se continúa usando `*ngIf` y `*ngFor` (obsoletos en Angular 20).  
+- Uso de carpeta **assets** en lugar de **public**, no acorde a la versión de Angular utilizada.  
+- El diseño de base de datos quedó incompleto:  
+  - **Modelo conceptual y lógico**: no evidenciados.  
+  - **Modelo físico y script**: en proceso, con problemas en nomenclatura (plural/singular), tipos de datos y consistencia de nombres entre tablas y objetos del frontend.  
+  - Script generado en **MySQL**, lo que implica cambiar conector y host en caso de mantener este motor.  
+
+---
+
+## 💡 4. ¿Qué podemos mejorar?
+
+- Finalizar la implementación de los **formularios reactivos** con validaciones completas y navegación entre login/registro.  
+- Revisar y unificar los **estilos globales** para evitar duplicaciones.  
+- Adoptar el **nuevo control de flujo (@if, @for)** en Angular para alinearse con la versión 20.  
+- Utilizar la carpeta **public** para imágenes y recursos estáticos.  
+- Mejorar la definición de **issues** agregando descripciones claras y asegurando asignación a todos los integrantes del equipo.  
+- Cerrar milestones dentro de los tiempos planificados.  
+- Completar los **tres modelos de base de datos** (conceptual, lógico y físico) y corregir nomenclatura, tipos de datos y consistencia con los objetos del frontend.  
+- Evaluar la elección del motor de base de datos según la integración futura con el backend (PostgreSQL recomendado).  
+
+---
