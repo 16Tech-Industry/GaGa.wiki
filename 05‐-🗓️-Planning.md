@@ -143,8 +143,8 @@ DASHBOARD, GESTIÓN DE CONTENIDO (CRUD)<br>
 QUIÉNES SOMOS<br>
 
 ## ✅ Tareas Específicas<br>
--Fran: login con form reactivo.<br>
--Heyme: crud de centrales.<br>
+-Fran: login con form reactivo, flujo de trabajo con registro.<br>
+-Heyme: crud de centrales. En conjunto con Fran, revisar que el login vaya al tablero usuario/centrales/admin depende del usuario.<br> 
 -Valen y Bauti: conexión con BD e implementación de Django.<br>
 -Guille: Validación de datos y consulta a bd del inicio de sesión.<br>
 
