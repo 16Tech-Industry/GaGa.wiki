@@ -192,3 +192,27 @@ Avances y estado actual:
 • Se Mostraron avances de las tareas asignadas.
 
 • Se organizo para la entrega de abp y exposicion del producto final.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+# Daily del día 07/10/2025:
+
+Avances y estado actual:
+
+• Se Mostraron avances de las tareas asignadas.
+
+• Bauti tuvo un inconveniente con el dashboard y solicito ayuda al grupo y valentin lo esta ayudando a  resolverlo.
+
+• Franco y Heyme estan trabajando juntos con el tema de los roles en el login y el registro.
+
+• Guille  mostro sus avances  de sus tareas y no tuvo ningun inconveninete por el momento.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+# Daily del día 11/10/2025:
+
+Avances y estado actual:
+
+• Surgio un inconveniente con el tema del login por parte de un compañero que no llego a hacerlo y se divieron  las tareas para poder completarla.
+
+• Franco y heyme  lograron resolver ese inconveniente y quedo todo bien.
+
+• Lucho no paricipo  de la reunion de ayer.
