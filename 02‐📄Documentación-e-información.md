@@ -30,4 +30,5 @@ Creación de bauti_dev_v2. Creada en base a la ultima versión hasta la fecha de
 # 📚Diagrama de Base de Datos.
 <img width="748" height="558" alt="diagrama base de datos GaGa" src="https://github.com/user-attachments/assets/462b3c0e-e9d2-4b79-9fc1-d532bed887a8" />
 
-
+# 📚DER.
+[DIAGRAMA ENTIDAD RELACION](https://drive.google.com/file/d/1mzvIKEbllHe430mfhQ4-HqgoNb9qweRk/view?usp=sharing)
