@@ -33,7 +33,9 @@ Creación de bauti_dev_v2. Creada en base a la ultima versión hasta la fecha de
 # 📚DER.
 [DIAGRAMA ENTIDAD RELACION](https://drive.google.com/file/d/1mzvIKEbllHe430mfhQ4-HqgoNb9qweRk/view?usp=sharing)
 
+
 ***
+
 
 <html>
 <body>
@@ -127,3 +129,4 @@ Lucho | Desarrollo del inicio de sesión y documentación en etapas iniciales. (
 <p data-start="5973" data-end="6123">El resultado final fue una <strong data-start="6000" data-end="6028">aplicación SPA funcional</strong> y <strong data-start="6031" data-end="6045">desplegada</strong>, fruto del esfuerzo conjunto de un equipo coordinado y orientado a objetivos.</p><!--EndFragment-->
 </body>
 </html>
+***
