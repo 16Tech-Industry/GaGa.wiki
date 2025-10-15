@@ -10,7 +10,7 @@ main
 └───dev
     ├───/Franco
     ├───/Guillermo_Dev
-    ├───/LCanasDev
+    ├───/LCanasDevAngular2.0
     ├───/Vale_Dev
     ├───/bauti_dev
     └───/heyme-corapse
