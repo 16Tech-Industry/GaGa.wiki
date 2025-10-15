@@ -52,7 +52,7 @@ AVILA, FRANCO: desarrollo del login y sobre nosotros, revisión de flujo de usua
 
 JUAREZ, VALENTIN: gestión del tablero Kanban, migración de vistas al framework Angular y desarrollo del backend Django junto con la base de datos.<br>
 
-BUSTOS, BAUTISTA: colaboración en el diseño y desarrollo del backend, conexión con PostgreSQL y apoyo en la estructura de datos.<br>
+BUSTOS, BAUTISTA: SCRUM MASTER. Colaboración en el diseño y desarrollo del backend, conexión con PostgreSQL y apoyo en la estructura de datos.<br>
 
 GIRAUDO, GUILLERMO: revisión y validación de datos, facilitación de retrospectivas y control de calidad del flujo de inicio de sesión.<br>
 
