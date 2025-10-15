@@ -46,7 +46,7 @@ Cada integrante asumió tareas según su especialización, manteniendo un flujo 
 <h3 data-start="3778" data-end="3808">👥 Roles y Participación</h3>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 Integrante | Aportes principales | Rol dentro del flujo
--- | -- | --
+
 Heyme | Planificación de sprints, control de hitos, desarrollo del CRUD y conexión Angular–Django. | Coordinación técnica / desarrollo frontend <br>
 Franco | Formularios de registro y login, revisión del flujo de usuarios, estilos y diseño. | Frontend / experiencia de usuario<br>
 Valentín | Gestión del tablero Kanban, migración de vistas a Angular, conexión Django–PostgreSQL. | Backend / gestión del flujo de tareas<br>
