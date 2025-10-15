@@ -46,17 +46,18 @@ Cada integrante asumió tareas según su especialización, manteniendo un flujo 
 <h3 data-start="3778" data-end="3808">👥 Roles y Participación</h3>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 
-CORASPE BUENO, HEYME: planificación de sprints, control de hitos, desarrollo del registro y módulo CRUD y soporte en la integración Angular–HTML.<br>
+CORASPE BUENO, HEYME: planificación de sprints, control de hitos, desarrollo del registro, módulo CRUD de centrales en dash administrador y soporte en la integración Angular–HTML. <br>
 
 AVILA, FRANCO: desarrollo del login y sobre nosotros, revisión de flujo de usuarios, participación en diseño visual e implementación de estilos.<br>
 
 JUAREZ, VALENTIN: gestión del tablero Kanban, migración de vistas al framework Angular y desarrollo del backend Django junto con la base de datos.<br>
 
-BUSTOS, BAUTISTA: SCRUM MASTER. Colaboración en el diseño y desarrollo del backend, conexión con PostgreSQL y apoyo en la estructura de datos.<br>
+BUSTOS, BAUTISTA: SCRUM MASTER, colaboración en el diseño y desarrollo del backend, conexión con PostgreSQL y apoyo en la estructura de datos, desarrollo de dashboard de administrador y módulo CRUD de usuarios<br>
 
-GIRAUDO, GUILLERMO: revisión y validación de datos, facilitación de retrospectivas y control de calidad del flujo de inicio de sesión.<br>
+GIRAUDO, GUILLERMO: revisión y validación de datos, facilitación de retrospectivas y control de calidad del flujo de inicio de sesión. Desarrollo de dashboard de usuario. Creación de tags de releases.<br>
 
 CAÑAS, LUCIANO: participación activa en los sprints iniciales, especialmente en la implementación del inicio de sesión y documentación técnica (sin participación en el sprint final).<br>
+
 
 </div></div>
 <hr data-start="4775" data-end="4778">
