@@ -45,14 +45,18 @@ Cada integrante asumió tareas según su especialización, manteniendo un flujo 
 <hr data-start="3773" data-end="3776">
 <h3 data-start="3778" data-end="3808">👥 Roles y Participación</h3>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Integrante | Aportes principales | Rol dentro del flujo
 
-Heyme | Planificación de sprints, control de hitos, desarrollo del CRUD y conexión Angular–Django. | Coordinación técnica / desarrollo frontend <br>
-Franco | Formularios de registro y login, revisión del flujo de usuarios, estilos y diseño. | Frontend / experiencia de usuario<br>
-Valentín | Gestión del tablero Kanban, migración de vistas a Angular, conexión Django–PostgreSQL. | Backend / gestión del flujo de tareas<br>
-Bautista | Diseño de base de datos, conexión con PostgreSQL y soporte en backend. | Data / integración<br>
-Guille | Validación de datos del login, control de calidad y facilitación de retrospectivas. | QA / análisis funcional<br>
-Lucho | Desarrollo del inicio de sesión y documentación en etapas iniciales. (Sin participación en el último sprint) | Frontend / documentación técnica<br>
+CORASPE BUENO, HEYME: planificación de sprints, control de hitos, desarrollo del registro y módulo CRUD y soporte en la integración Angular–HTML.<br>
+
+AVILA, FRANCO: desarrollo del login y sobre nosotros, revisión de flujo de usuarios, participación en diseño visual e implementación de estilos.<br>
+
+JUAREZ, VALENTIN: gestión del tablero Kanban, migración de vistas al framework Angular y desarrollo del backend Django junto con la base de datos.<br>
+
+BUSTOS, BAUTISTA: colaboración en el diseño y desarrollo del backend, conexión con PostgreSQL y apoyo en la estructura de datos.<br>
+
+GIRAUDO, GUILLERMO: revisión y validación de datos, facilitación de retrospectivas y control de calidad del flujo de inicio de sesión.<br>
+
+CAÑAS, LUCIANO: participación activa en los sprints iniciales, especialmente en la implementación del inicio de sesión y documentación técnica (sin participación en el sprint final).<br>
 
 </div></div>
 <hr data-start="4775" data-end="4778">
