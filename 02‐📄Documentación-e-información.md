@@ -32,7 +32,7 @@ Creación de bauti_dev_v2. Creada en base a la ultima versión hasta la fecha de
 
 # 📚DER.
 [DIAGRAMA ENTIDAD RELACION](https://drive.google.com/file/d/1mzvIKEbllHe430mfhQ4-HqgoNb9qweRk/view?usp=sharing)
-
+-- | -- | --
 <html>
 <body>
 <!--StartFragment--><h3 data-start="3461" data-end="3492">⚙️ Metodología de trabajo</h3>
