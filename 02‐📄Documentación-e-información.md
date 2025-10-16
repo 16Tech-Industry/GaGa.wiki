@@ -134,7 +134,12 @@ CAÑAS, LUCIANO: participación activa en los sprints iniciales, especialmente e
 <p data-start="5973" data-end="6123">El resultado final fue una <strong data-start="6000" data-end="6028">aplicación SPA funcional</strong> y <strong data-start="6031" data-end="6045">desplegada</strong>, fruto del esfuerzo conjunto de un equipo coordinado y orientado a objetivos.</p><!--EndFragment-->
 </body>
 </html>
+
 ***
 ***
+
+
 # 📚Modelado y arquitectura de software].
 [Modelado y arquitectura de software](https://docs.google.com/document/d/1Q19IGdFJU689Z_5yKYx8v1cTtSAk5nnZ/edit?usp=sharing&ouid=106193012272859265074&rtpof=true&sd=true)
+
+***
