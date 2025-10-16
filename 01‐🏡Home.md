@@ -45,7 +45,7 @@ Semana del 8/9/25
 ***
 Flujo de trabajo.<br><br>
 ¿Cómo registrar usuario y acceder al dashboard de usuario?<br><br>
-● Registro del usuario<br>
+● Registro del usuario<br><br>
 Dirígete a la página de registro (registrarse) y completa el formulario con los datos del
 usuario.<br>
 De allí será dirigido al inicio de sesión e ingresa con mail y contraseña registrados.<br>
