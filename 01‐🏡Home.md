@@ -44,7 +44,7 @@ Semana del 8/9/25
 
 ***
 ## Flujo de trabajo.<br><br>
-### ¿Cómo registrar usuario y acceder al dashboard de usuario?<br><
+### ¿Cómo registrar usuario y acceder al dashboard de usuario?<br>
 ● Registro del usuario<br><br>
 Dirígete a la página de registro (registrarse) y completa el formulario con los datos del
 usuario.<br>
@@ -55,7 +55,7 @@ energético ahorro.<br><br>
 usuario: jmartinez@gmail.com<br>
 contraseña: JMartin12!<br><br>
 ### ¿Cómo ingresar con usuario administrador y acceder al dashboard de administrador?<br>
-● Inicio de sesión como administrador<br>
+● Inicio de sesión como administrador<br><br>
 Ve a la página de login (/login), ingresa las credenciales del usuario administrador y
 accede.<br><br>
 usuario: admin@admin.com<br>
