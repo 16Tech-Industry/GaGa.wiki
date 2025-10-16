@@ -56,7 +56,7 @@ usuario: jmartinez@gmail.com<br>
 contraseña: JMartin12!<br><br>
 ### ¿Cómo ingresar con usuario administrador y acceder al dashboard de administrador?<br>
 ● Inicio de sesión como administrador<br>
-Ve a la página de login (/login)), ingresa las credenciales del usuario administrador y
+Ve a la página de login (/login), ingresa las credenciales del usuario administrador y
 accede.<br><br>
 usuario: admin@admin.com<br>
 contraseña: admin<br><br>
