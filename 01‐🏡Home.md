@@ -54,7 +54,7 @@ métricas de consumo y el historial de humedad, temperatura, consumo energético
 energético ahorro.<br><br>
 usuario: jmartinez@gmail.com<br>
 contraseña: JMartin12!<br><br>
-### ¿Cómo ingresar con usuario administrador y acceder al dashboard de administrador?<br><
+### ¿Cómo ingresar con usuario administrador y acceder al dashboard de administrador?<br>
 ● Inicio de sesión como administrador<br>
 Ve a la página de login (/login)), ingresa las credenciales del usuario administrador y
 accede.<br><br>
