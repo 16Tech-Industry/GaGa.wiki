@@ -135,3 +135,7 @@ CAÑAS, LUCIANO: participación activa en los sprints iniciales, especialmente e
 </body>
 </html>
 ***
+
+***
+# 📚Modelado y arquitectura de software].
+[Modelado y arquitectura de software](https://docs.google.com/document/d/1Q19IGdFJU689Z_5yKYx8v1cTtSAk5nnZ/edit?usp=sharing&ouid=106193012272859265074&rtpof=true&sd=true)
