@@ -43,7 +43,7 @@ Semana del 8/9/25
  - Se añadió en documentación el diagrama de la base de datos.
 
 ***
-Flujo de trabajo.<br>
+Flujo de trabajo.<br><br>
 ¿Cómo registrar usuario y acceder al dashboard de usuario?<br><br>
 ● Registro del usuario<br>
 Dirígete a la página de registro (registrarse) y completa el formulario con los datos del
