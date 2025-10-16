@@ -41,3 +41,28 @@ Creación de la primera Release y continuidad de la ceremonia SCRUM. Creación d
 Semana del 8/9/25
  - Se agrego reactividad a las paginas Registro, Dashboard usuario y administrador(en la vista de usuarios) utilizando el serivicio de json server.
  - Se añadió en documentación el diagrama de la base de datos.
+
+***
+Flujo de trabajo.<br>
+¿Cómo registrar usuario y acceder al dashboard de usuario?<br><br>
+● Registro del usuario<br>
+Dirígete a la página de registro (registrarse) y completa el formulario con los datos del
+usuario.<br>
+De allí será dirigido al inicio de sesión e ingresa con mail y contraseña registrados.<br>
+Una vez iniciada la sesión serás dirigido al dashboard de usuarios, donde puedes ver las
+métricas de consumo y el historial de humedad, temperatura, consumo energético y consumo
+energético ahorro.<br><br>
+usuario: jmartinez@gmail.com<br>
+contraseña: JMartin12!<br><br>
+¿Cómo ingresar con usuario administrador y acceder al dashboard de administrador?<br>
+● Inicio de sesión como administrador<br>
+Ve a la página de login (/login)), ingresa las credenciales del usuario administrador y
+accede.<br><br>
+usuario: admin@admin.com<br>
+contraseña: admin<br><br>
+● Acceso al dashboard de administrador<br><br>
+Una vez autenticado como administrador, serás redirigido al dashboard de administrador
+(/dash-admin). Desde allí podrás gestionar usuarios y centrales, creación, edición y
+borrado de perfiles.<br>
+● Reemplaza contraseña Django settings:<br>
+Modificar contraseña de base de datos en archivo gaga/settings.py
