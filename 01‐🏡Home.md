@@ -63,6 +63,6 @@ contraseña: admin<br><br>
 ● Acceso al dashboard de administrador<br><br>
 Una vez autenticado como administrador, serás redirigido al dashboard de administrador
 (/dash-admin). Desde allí podrás gestionar usuarios y centrales, creación, edición y
-borrado de perfiles.<br>
+borrado de perfiles.<br><br>
 ● Reemplaza contraseña Django settings:<br>
 Modificar contraseña de base de datos en archivo gaga/settings.py
